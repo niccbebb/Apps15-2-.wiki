@@ -1,1 +1,3 @@
-Welcome to the Apps15-2- wiki!
+# Wiki Home Page: Nicole Bebb.
+## Student ID: 22044097
+## Course: Data Science.
