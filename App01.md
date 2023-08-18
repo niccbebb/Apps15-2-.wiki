@@ -32,27 +32,31 @@ The Application should:
 ### Outstanding Features (>=85%)
 Only one of the the following features is required to achieve an outstanding application
 
-13. A Mobile Phone App version of the distance converter or
-14. A console version that offers a choice of at least 6 different units of length 
+12. A Mobile Phone App version of the distance converter or
+13. A console version that offers a choice of at least 6 different units of length 
 ([See Unit Converters](https://www.unitconverters.net/))
 
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![](https://github.com/niccbebb/Apps15-2-/blob/master/ConsoleAppProject/Images/Image%2018-08-2023%20at%2003.50.jpg)
+
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
+![](https://github.com/niccbebb/Apps15-2-/blob/master/ConsoleAppProject/Images/Image%2018-08-2023%20at%2003.49.jpg)
 
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
+![](https://github.com/niccbebb/Apps15-2-/blob/master/ConsoleAppProject/Images/Image%2018-08-2023%20at%2003.44.jpg)
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+![Screen Shot](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/Image%2007-03-2022%20at%2004.45.jpg)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
@@ -86,8 +90,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement would be to output an error message when an invalid unit choice is entered.
+2. Include 3 more units of length.
+3. Create a Mobile Phone App version of the distance converter.
+4. I should of used the Console Helper.
+5. Would of been good to try the advance features and do the 6 unit tests.
