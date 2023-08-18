@@ -51,6 +51,13 @@ One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 ![](https://github.com/niccbebb/Apps15-2-/blob/master/ConsoleAppProject/Images/Image%2018-08-2023%20at%2003.44.jpg)
 
+
+![](https://github.com/niccbebb/Apps15-2-/blob/master/ConsoleAppProject/Images/Feet_to_Miles.jpg)
+
+
+![](https://github.com/niccbebb/Apps15-2-/blob/master/ConsoleAppProject/Images/Miles_to_Metres.jpg)
+
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
